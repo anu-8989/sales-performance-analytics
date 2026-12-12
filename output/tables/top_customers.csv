@@ -1,0 +1,26 @@
+overall_rank,regional_rank,customer_id,company_name,region,segment,industry,total_deals,won_orders,win_rate_pct,total_won_revenue,avg_won_discount_pct,categories_adopted,last_won_date,cumulative_revenue_pct
+1,1,CUST-0332,Nimbus Cloud Partners,North America,Enterprise,Retail & E-Commerce,25,21,84.0,884930.0,12.62,4,2025-12-24,1.92
+2,2,CUST-0032,Atlas Industries Corp.,North America,Enterprise,Enterprise SaaS,36,12,33.33,604410.0,10.0,4,2025-08-10,3.24
+3,1,CUST-0668,Oakridge Digital Group,LATAM,Enterprise,Logistics,26,12,46.15,584360.0,7.92,4,2025-09-19,4.51
+4,3,CUST-0232,Ironclad Ventures Group,North America,Enterprise,Education,16,14,87.5,573650.0,7.86,4,2025-12-07,5.76
+5,1,CUST-0636,Lumen Logistics Technologies,EMEA,Enterprise,Media & Telecom,13,9,69.23,569570.0,10.56,4,2025-12-18,7.0
+6,1,CUST-0484,Ironclad Media Technologies,APAC,Enterprise,Logistics,19,11,57.89,561110.0,8.64,3,2025-08-17,8.22
+7,2,CUST-0140,Apex Ventures LLC,EMEA,Enterprise,Unspecified,19,11,57.89,555435.0,8.64,4,2025-10-14,9.42
+8,4,CUST-0466,Aether Financial Group,North America,Enterprise,Manufacturing,30,16,53.33,539560.0,12.5,4,2025-12-10,10.6
+9,2,CUST-0077,Pulse Robotics Inc.,APAC,Enterprise,Logistics,23,11,47.83,470915.0,5.91,4,2025-11-07,11.62
+10,2,CUST-0705,Foundry Networks Partners,LATAM,Enterprise,Healthcare,22,9,40.91,426450.0,12.22,4,2025-12-10,12.55
+11,3,CUST-0624,Harbor Robotics Group,LATAM,Enterprise,Retail & E-Commerce,16,10,62.5,421830.0,8.0,3,2025-06-28,13.46
+12,5,CUST-0729,Orbit Digital Inc.,North America,Enterprise,Media & Telecom,27,12,44.44,404385.0,12.92,4,2025-12-22,14.34
+13,3,CUST-0790,Meridian Logistics Inc.,EMEA,Enterprise,FinTech,21,9,42.86,395700.0,7.78,4,2025-08-18,15.2
+14,3,CUST-0626,Crest Retail Technologies,APAC,Enterprise,Manufacturing,19,8,42.11,391570.0,5.63,4,2025-09-17,16.06
+15,4,CUST-0449,Stratos Labs LLC,APAC,Enterprise,Media & Telecom,21,9,42.86,388975.0,8.33,4,2025-12-21,16.9
+16,6,CUST-0530,Bridge Bio Corp.,North America,Enterprise,Manufacturing,20,11,55.0,380555.0,14.09,3,2025-12-25,17.73
+17,5,CUST-0037,Northstar Health Inc.,APAC,Enterprise,Unspecified,7,4,57.14,363225.0,13.75,2,2025-12-12,18.52
+18,7,CUST-0218,Everest Networks Inc.,North America,Enterprise,Logistics,11,9,81.82,362020.0,8.89,3,2025-12-27,19.31
+19,6,CUST-0536,Stratos Health Partners,APAC,Enterprise,Healthcare,19,9,47.37,362010.0,6.67,4,2025-07-17,20.09
+20,8,CUST-0353,Apex Labs Group,North America,Enterprise,Manufacturing,21,10,47.62,360530.0,14.5,4,2025-11-26,20.88
+21,4,CUST-0435,Keystone Bio Inc.,LATAM,Enterprise,Education,11,7,63.64,354290.0,5.71,4,2025-12-27,21.65
+22,9,CUST-0097,Canyon Bio Technologies,North America,Enterprise,Manufacturing,24,13,54.17,351850.0,10.38,4,2025-12-19,22.41
+23,10,CUST-0315,Terra Industries Corp.,North America,Enterprise,Manufacturing,10,7,70.0,341530.0,6.43,4,2025-12-09,23.16
+24,4,CUST-0197,Silverline Cloud LLC,EMEA,Enterprise,Logistics,11,6,54.55,325505.0,3.33,3,2025-12-16,23.86
+25,11,CUST-0048,Quantum Security LLC,North America,Enterprise,Enterprise SaaS,7,6,85.71,316795.0,10.0,4,2025-08-15,24.55

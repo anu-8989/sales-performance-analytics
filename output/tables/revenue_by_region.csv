@@ -1,0 +1,5 @@
+revenue_rank,region,total_customers,active_reps,total_deals,won_deals,win_rate_pct,total_revenue,avg_won_deal_size,revenue_share_pct
+1,North America,308,8,1526,879,57.6,19439465.0,22115.43,42.27
+2,EMEA,240,5,1068,598,55.99,11562635.0,19335.51,25.14
+3,APAC,158,4,730,418,57.26,9048545.0,21647.24,19.68
+4,LATAM,87,3,476,259,54.41,5937210.0,22923.59,12.91

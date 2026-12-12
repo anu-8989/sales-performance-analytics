@@ -1,0 +1,22 @@
+{
+  "database_path": "data\\sales_analytics.db",
+  "tables": {
+    "sales_reps": 20,
+    "products": 16,
+    "customers": {
+      "raw_rows": 836,
+      "clean_rows": 800,
+      "duplicates_removed": 36,
+      "missing_industry_imputed": 16,
+      "missing_email_imputed": 28
+    },
+    "orders": {
+      "raw_rows": 3939,
+      "clean_rows": 3800,
+      "invalid_rows_dropped": 24,
+      "duplicates_removed": 115,
+      "missing_discount_recovered_or_imputed": 48,
+      "missing_total_amount_recomputed": 42
+    }
+  }
+}

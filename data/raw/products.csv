@@ -1,0 +1,17 @@
+product_id,product_name,category,unit_price
+PROD-001,Core CRM Suite - Starter,Core Platform,3200.0
+PROD-002,Core CRM Suite - Growth,Core Platform,7500.0
+PROD-003,Core CRM Suite - Enterprise,Core Platform,18500.0
+PROD-004,Revenue Intelligence Hub,Core Platform,12000.0
+PROD-005,Predictive Forecasting Pack,Analytics Add-On,4800.0
+PROD-006,Executive BI Connector,Analytics Add-On,3600.0
+PROD-007,Attribution & Funnel Module,Analytics Add-On,5400.0
+PROD-008,AI Deal Scoring Engine,Analytics Add-On,6800.0
+PROD-009,CRM Data Migration Package,Professional Services,6500.0
+PROD-010,Custom API Integration,Professional Services,9200.0
+PROD-011,Sales Ops Enablement Workshop,Professional Services,4200.0
+PROD-012,Dedicated Implementation Sprint,Professional Services,14500.0
+PROD-013,Priority SLA Support,Enterprise Support,2800.0
+PROD-014,24/7 Technical Account Manager,Enterprise Support,11000.0
+PROD-015,Compliance & Audit Vault,Enterprise Support,5900.0
+PROD-016,Sandbox & Multi-Region Failover,Enterprise Support,8400.0

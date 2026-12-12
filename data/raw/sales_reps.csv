@@ -1,0 +1,21 @@
+rep_id,rep_name,region,hire_date,annual_quota
+REP-001,Maya Patel,North America,2021-07-17,901000.0
+REP-002,Ethan Brooks,North America,2023-10-17,1089000.0
+REP-003,Hannah Nguyen,North America,2023-04-24,968000.0
+REP-004,Ava Nguyen,North America,2021-03-23,896000.0
+REP-005,Priya Patel,North America,2023-02-23,883000.0
+REP-006,Hannah Park,North America,2021-03-27,978000.0
+REP-007,Mason Patel,North America,2020-11-22,1073000.0
+REP-008,Oliver Sharma,North America,2020-11-14,889000.0
+REP-009,Oliver Brooks,EMEA,2020-07-08,751000.0
+REP-010,Zoe Hayes,EMEA,2023-05-21,717000.0
+REP-011,Liam Sullivan,EMEA,2023-01-03,675000.0
+REP-012,Elijah Nguyen,EMEA,2023-02-04,725000.0
+REP-013,Priya Hayes,EMEA,2023-03-28,695000.0
+REP-014,Noah Carter,APAC,2023-09-16,565000.0
+REP-015,Elena Nguyen,APAC,2021-04-21,718000.0
+REP-016,Elijah Sharma,APAC,2022-07-17,663000.0
+REP-017,Zoe Diaz,APAC,2022-01-28,595000.0
+REP-018,Mason Nguyen,LATAM,2023-06-01,530000.0
+REP-019,Hannah Bennett,LATAM,2020-11-30,497000.0
+REP-020,Mason Alvarez,LATAM,2021-03-25,539000.0

@@ -1,0 +1,13 @@
+segment,discount_level,discount_sort_order,total_deals,won_deals,win_rate_pct,win_rate_vs_segment_avg_pp,win_rate_rank_in_segment,won_revenue,avg_won_deal_value
+Enterprise,No Discount (0%),1,238,104,43.7,-1.93,3,4924600.0,47351.92
+Enterprise,Low (1-10%),2,612,334,54.58,8.95,1,13158920.0,39397.96
+Enterprise,Medium (11-20%),3,358,187,52.23,6.6,2,7214800.0,38581.82
+Enterprise,High (21%+),4,125,40,32.0,-13.63,4,1111100.0,27777.5
+Mid-Market,No Discount (0%),1,293,158,53.92,0.68,2,3150300.0,19938.61
+Mid-Market,Low (1-10%),2,571,379,66.37,13.13,1,7223305.0,19058.85
+Mid-Market,Medium (11-20%),3,281,148,52.67,-0.57,3,2237450.0,15117.91
+Mid-Market,High (21%+),4,100,40,40.0,-13.24,4,580110.0,14502.75
+SMB,No Discount (0%),1,425,285,67.06,12.68,2,2561500.0,8987.72
+SMB,Low (1-10%),2,505,348,68.91,14.52,1,2880435.0,8277.11
+SMB,Medium (11-20%),3,203,104,51.23,-3.16,3,733165.0,7049.66
+SMB,High (21%+),4,89,27,30.34,-24.04,4,212170.0,7858.15

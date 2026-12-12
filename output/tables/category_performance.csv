@@ -1,0 +1,5 @@
+category_rank,category,total_deals,won_orders,win_rate_pct,total_revenue,revenue_share_pct,avg_discount_pct
+1,Core Platform,1128,664,58.87,17678160.0,38.44,7.84
+2,Professional Services,844,471,55.81,11005410.0,23.93,8.99
+3,Enterprise Support,882,489,55.44,9924845.0,21.58,8.32
+4,Analytics Add-On,946,530,56.03,7379440.0,16.05,8.6
